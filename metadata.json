@@ -1,0 +1,7 @@
+{
+  "name": "Ali Hossain Chowdhury Agro Fish Firm",
+  "description": "Professional business management and sales application for a Bangladesh-based agro-fish firm, featuring product management, order tracking, and sales analytics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
